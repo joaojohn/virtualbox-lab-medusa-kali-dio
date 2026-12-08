@@ -16,7 +16,8 @@ Wordlist utilizada: foi utilizado pela ferramenta Metasploitable 2
 Passo a passo: foi feito um teste de vulnerabilidade  onde descobriu o IP do alvos e nisso fez um ataque para descobrir senhas padrões  
 
 ## Comando utilizado
- o comando  Kali
+ O comando  Kali
+ 
 echo -e "user\nmsfadmin\nservice" > smb_users.txt 
 echo -e "password\n123456\nwelcome123\nmsfadmin"
 
